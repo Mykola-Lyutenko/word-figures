@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Межі небезпечних зон крана Liebherr 140 EC-H10</title>
+<title>Межі небезпечних зон крана Liebherr 140 EC-H 10</title>
 <style>
   :root {
     --bg: #FFFFFF;
@@ -517,35 +517,32 @@
 </head>
 <body>
 <div class="container">
-  <h1 class="visual-title">Межі небезпечних зон крана Liebherr 140 EC-H10 перевищують габарити ділянки й потребують обмеження повороту стріли</h1>
+  <h1 class="visual-title">Межі небезпечних зон крана Liebherr 140 EC-H 10 (стріла 50 м) перевищують ділянку 0,24 га й потребують координатного блокування</h1>
 
   <!-- Top Panel Controls -->
   <div class="controls-bar">
-    <span class="panel-label">Масштабований план небезпечних зон (10 м сітка)</span>
+    <span class="panel-label">Масштабований план небезпечних зон (сітка 10 м)</span>
     <div class="toggle-group" role="group" aria-label="Вибір сценарію небезпечної зони крана">
       <button type="button" class="toggle-btn active" data-mode="both">Обидві зони</button>
       <button type="button" class="toggle-btn" data-mode="bucket">
-        <span class="dot" style="background:#12B5CB;"></span>Баддя БП-1,6 (43,1 м)
+        <span class="dot" style="background:#12B5CB;"></span>Баддя БП-1,0 (48,65 м)
       </button>
       <button type="button" class="toggle-btn" data-mode="rebar">
-        <span class="dot" style="background:#D93025;"></span>Арматура 6 м (45,0 м)
+        <span class="dot" style="background:#D93025;"></span>Арматура 6 м (50,00 м)
       </button>
     </div>
   </div>
 
   <!-- Top Panel: Scaled 2D CAD-Style SVG Plan -->
   <div class="plan-wrapper">
-    <svg id="site-plan" viewBox="0 0 760 465" role="img" aria-label="Масштабований план небезпечних зон баштового крана Liebherr 140 EC-H10 та 16-поверхової будівлі у м. Житомирі">
+    <svg id="site-plan" viewBox="0 0 760 465" role="img" aria-label="Масштабований план небезпечних зон баштового крана Liebherr 140 EC-H 10 та 16-поверхового будинку у м. Житомирі">
       <defs>
-        <!-- Red diagonal hatch for forbidden slew sector -->
         <pattern id="forbidden-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
           <line x1="0" y1="0" x2="0" y2="8" stroke="var(--accent-red)" stroke-width="1.4" stroke-opacity="0.45" />
         </pattern>
-        <!-- Subtle hatch for existing 2-5 story brick buildings -->
         <pattern id="existing-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
           <line x1="0" y1="0" x2="0" y2="6" stroke="var(--context-stroke)" stroke-width="0.9" stroke-opacity="0.55" />
         </pattern>
-        <!-- Arrowhead markers -->
         <marker id="arrow-dim" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
           <path d="M 1 1 L 7 4 L 1 7 z" fill="var(--text-secondary)" />
         </marker>
@@ -554,220 +551,223 @@
         </marker>
       </defs>
 
-      <!-- Background 10m metric grid (1 m = 4.6 px; 10 m = 46 px; centered on crane at 365, 218) -->
+      <!-- Background 10m metric grid (1 m = 4.0 px; 10 m = 40 px; centered on crane at 365, 215) -->
       <g id="metric-grid" stroke="var(--grid-line)" stroke-width="1">
-        <!-- Vertical lines: x = 365 + k*46 -->
-        <line x1="43" y1="0" x2="43" y2="465" />
-        <line x1="89" y1="0" x2="89" y2="465" />
-        <line x1="135" y1="0" x2="135" y2="465" />
-        <line x1="181" y1="0" x2="181" y2="465" />
-        <line x1="227" y1="0" x2="227" y2="465" />
-        <line x1="273" y1="0" x2="273" y2="465" />
-        <line x1="319" y1="0" x2="319" y2="465" />
+        <line x1="5" y1="0" x2="5" y2="465" />
+        <line x1="45" y1="0" x2="45" y2="465" />
+        <line x1="85" y1="0" x2="85" y2="465" />
+        <line x1="125" y1="0" x2="125" y2="465" />
+        <line x1="165" y1="0" x2="165" y2="465" />
+        <line x1="205" y1="0" x2="205" y2="465" />
+        <line x1="245" y1="0" x2="245" y2="465" />
+        <line x1="285" y1="0" x2="285" y2="465" />
+        <line x1="325" y1="0" x2="325" y2="465" />
         <line x1="365" y1="0" x2="365" y2="465" stroke="var(--grid-major)" stroke-dasharray="4,4" />
-        <line x1="411" y1="0" x2="411" y2="465" />
-        <line x1="457" y1="0" x2="457" y2="465" />
-        <line x1="503" y1="0" x2="503" y2="465" />
-        <line x1="549" y1="0" x2="549" y2="465" />
-        <line x1="595" y1="0" x2="595" y2="465" />
-        <line x1="641" y1="0" x2="641" y2="465" />
-        <line x1="687" y1="0" x2="687" y2="465" />
-        <line x1="733" y1="0" x2="733" y2="465" />
-        <!-- Horizontal lines: y = 218 + k*46 -->
-        <line x1="0" y1="34" x2="760" y2="34" />
-        <line x1="0" y1="80" x2="760" y2="80" />
-        <line x1="0" y1="126" x2="760" y2="126" />
-        <line x1="0" y1="172" x2="760" y2="172" />
-        <line x1="0" y1="218" x2="760" y2="218" stroke="var(--grid-major)" stroke-dasharray="4,4" />
-        <line x1="0" y1="264" x2="760" y2="264" />
-        <line x1="0" y1="310" x2="760" y2="310" />
-        <line x1="0" y1="356" x2="760" y2="356" />
-        <line x1="0" y1="402" x2="760" y2="402" />
-        <line x1="0" y1="448" x2="760" y2="448" />
+        <line x1="405" y1="0" x2="405" y2="465" />
+        <line x1="445" y1="0" x2="445" y2="465" />
+        <line x1="485" y1="0" x2="485" y2="465" />
+        <line x1="525" y1="0" x2="525" y2="465" />
+        <line x1="565" y1="0" x2="565" y2="465" />
+        <line x1="605" y1="0" x2="605" y2="465" />
+        <line x1="645" y1="0" x2="645" y2="465" />
+        <line x1="685" y1="0" x2="685" y2="465" />
+        <line x1="725" y1="0" x2="725" y2="465" />
+        <line x1="0" y1="15" x2="760" y2="15" />
+        <line x1="0" y1="55" x2="760" y2="55" />
+        <line x1="0" y1="95" x2="760" y2="95" />
+        <line x1="0" y1="135" x2="760" y2="135" />
+        <line x1="0" y1="175" x2="760" y2="175" />
+        <line x1="0" y1="215" x2="760" y2="215" stroke="var(--grid-major)" stroke-dasharray="4,4" />
+        <line x1="0" y1="255" x2="760" y2="255" />
+        <line x1="0" y1="295" x2="760" y2="295" />
+        <line x1="0" y1="335" x2="760" y2="335" />
+        <line x1="0" y1="375" x2="760" y2="375" />
+        <line x1="0" y1="415" x2="760" y2="415" />
+        <line x1="0" y1="455" x2="760" y2="455" />
       </g>
 
       <!-- Urban Context: Krylov Lane (south/southwest) & existing 2-5 story brick residential buildings -->
       <g id="urban-context">
         <!-- Krylov Lane road strip -->
-        <path d="M 105 398 L 265 362 L 560 362 L 560 385 L 270 385 L 112 422 Z"
+        <path d="M 108 394 L 240 360 L 560 360 L 560 384 L 246 384 L 116 418 Z"
               fill="var(--road-fill)" stroke="var(--road-stroke)" stroke-width="1" />
-        <text x="468" y="377" font-size="10.5" font-style="italic" fill="var(--text-secondary)" letter-spacing="0.03em">пров. Крилова</text>
+        <text x="480" y="376" font-size="10.5" font-style="italic" fill="var(--text-secondary)" letter-spacing="0.03em">пров. Крилова</text>
 
-        <!-- Existing 2-5 story brick residential buildings (south & southwest) -->
+        <!-- Existing 2-5 story brick residential buildings (2КЖ, 5КЖ) -->
         <g fill="var(--context-fill)" stroke="var(--context-stroke)" stroke-width="1.1">
-          <!-- Southwest 2-story brick house -->
-          <rect x="172" y="290" width="58" height="44" rx="1" />
-          <rect x="172" y="290" width="58" height="44" rx="1" fill="url(#existing-hatch)" />
-          <!-- South 5-story brick residential building -->
-          <rect x="268" y="394" width="136" height="42" rx="1" />
-          <rect x="268" y="394" width="136" height="42" rx="1" fill="url(#existing-hatch)" />
-          <!-- Southeast 2-story building -->
-          <rect x="424" y="394" width="76" height="36" rx="1" />
-          <rect x="424" y="394" width="76" height="36" rx="1" fill="url(#existing-hatch)" />
+          <rect x="165" y="294" width="54" height="40" rx="1" />
+          <rect x="165" y="294" width="54" height="40" rx="1" fill="url(#existing-hatch)" />
+          <rect x="262" y="394" width="140" height="40" rx="1" />
+          <rect x="262" y="394" width="140" height="40" rx="1" fill="url(#existing-hatch)" />
+          <rect x="420" y="394" width="84" height="36" rx="1" />
+          <rect x="420" y="394" width="84" height="36" rx="1" fill="url(#existing-hatch)" />
         </g>
-        <text x="201" y="316" text-anchor="middle" font-size="9.5" font-weight="500" fill="var(--text-secondary)">2 пов.</text>
-        <text x="336" y="419" text-anchor="middle" font-size="10" font-weight="500" fill="var(--text-secondary)">Житловий будинок (5 пов.)</text>
-        <text x="462" y="416" text-anchor="middle" font-size="9.5" font-weight="500" fill="var(--text-secondary)">2 пов.</text>
+        <text x="192" y="318" text-anchor="middle" font-size="9.5" font-weight="500" fill="var(--text-secondary)">2КЖ</text>
+        <text x="332" y="418" text-anchor="middle" font-size="10" font-weight="500" fill="var(--text-secondary)">Житловий будинок (5КЖ)</text>
+        <text x="462" y="416" text-anchor="middle" font-size="9.5" font-weight="500" fill="var(--text-secondary)">2КЖ</text>
       </g>
 
-      <!-- Forbidden Slew Sector (South / Southwest toward Krylov Lane & existing 2-5 story housing) -->
+      <!-- Forbidden Slew Sector (South / Southwest toward Krylov Lane & existing 2КЖ/5КЖ) -->
       <g id="zone-forbidden" class="zone-interactive" data-zone="forbidden">
-        <path d="M 365 218 L 274.26 404.05 A 207 207 0 0 1 166.02 160.94 Z"
-              fill="var(--forbidden-fill)" />
-        <path d="M 365 218 L 274.26 404.05 A 207 207 0 0 1 166.02 160.94 Z"
-              fill="url(#forbidden-hatch)" stroke="var(--accent-red)" stroke-width="1.3" stroke-opacity="0.7" />
+        <path d="M 365.0 215.0 L 470.98 384.61 A 200 200 0 0 1 179.56 289.92 Z" fill="var(--forbidden-fill)" />
+        <path d="M 365.0 215.0 L 470.98 384.61 A 200 200 0 0 1 179.56 289.92 Z" fill="url(#forbidden-hatch)" stroke="var(--accent-red)" stroke-width="1.3" stroke-opacity="0.7" />
       </g>
 
-      <!-- Concentric Crane Danger & Reach Zones centered at (365, 218) -->
-      <!-- 1. Rebar 6 m danger zone: R = 45.0 m = 207.0 px -->
+      <!-- Concentric Crane Danger & Reach Zones centered at (365, 215), 1 m = 4.0 px -->
+      <!-- 1. Rebar 6 m danger zone (working reach 37.0 m): R = 50.00 m = 200.0 px -->
       <circle id="ring-rebar" class="zone-interactive" data-zone="rebar"
-              cx="365" cy="218" r="207"
+              cx="365" cy="215" r="200"
               fill="none" stroke="var(--accent-red)" stroke-width="2.2" stroke-dasharray="8,4" />
 
-      <!-- 2. Concrete bucket BP-1.6 danger zone: R = 43.1 m = 198.26 px -->
+      <!-- 2. Concrete bucket BP-1.0 danger zone (working reach 37.0 m): R = 48.65 m = 194.6 px -->
       <circle id="ring-bucket" class="zone-interactive" data-zone="bucket"
-              cx="365" cy="218" r="198.26"
+              cx="365" cy="215" r="194.6"
               fill="none" stroke="var(--accent-cyan)" stroke-width="2" stroke-dasharray="6,4" />
 
-      <!-- 3. Limited trolley reach: R = 32.0 m = 147.2 px -->
+      <!-- 3. Working limited trolley reach: R = 37.0 m = 148.0 px -->
       <circle id="ring-limit" class="zone-interactive" data-zone="limit"
-              cx="365" cy="218" r="147.2"
+              cx="365" cy="215" r="148"
               fill="none" stroke="var(--accent-blue)" stroke-width="1.8" />
 
-      <!-- 4. Working reach: R = 28.0 m = 128.8 px -->
+      <!-- 4. Krylov sector limited reach: R = 32.0 m = 128.0 px -->
       <circle id="ring-work" class="zone-interactive" data-zone="work"
-              cx="365" cy="218" r="128.8"
+              cx="365" cy="215" r="128"
               fill="none" stroke="var(--accent-blue)" stroke-width="1.4" stroke-dasharray="4,4" stroke-opacity="0.85" />
 
-      <!-- Site Boundary: 0.12 ha = 1,200 m² (37.5 m x 32.0 m -> 172.5 x 147.2 px) -->
+      <!-- Site Boundary: 0.24 ha = 2400 m² (~56.0 m x 42.86 m -> 224.0 x 171.4 px) -->
       <g id="site-boundary" class="zone-interactive" data-zone="site">
-        <rect x="278.75" y="208.8" width="172.5" height="147.2"
+        <rect x="253" y="178" width="224" height="171.4"
               fill="none" stroke="var(--text-primary)" stroke-width="1.6" stroke-dasharray="10,4,2,4" />
       </g>
 
-      <!-- Building Perimeter Danger Zone: +7.0 m (32.2 px) around 27.9 x 24.0 m footprint -->
+      <!-- Two-story amenities block (NE corner, 55 m² footprint) -->
+      <g id="amenities-block" class="zone-interactive" data-zone="amenities">
+        <rect x="424" y="184" width="46" height="20" rx="2"
+              fill="#FEF3C7" stroke="#D97706" stroke-width="1.3" />
+        <text x="447" y="197" text-anchor="middle" font-size="8" font-weight="700" fill="#92400E">Побут. 2 яруси</text>
+      </g>
+
+      <!-- Building Perimeter Danger Zone: +7.0 m (28.0 px) around 45.0 x 23.2 m footprint -->
       <g id="zone-perimeter" class="zone-interactive" data-zone="perimeter">
-        <rect x="268.63" y="206.5" width="192.74" height="174.8" rx="32.2" ry="32.2"
+        <rect x="247" y="207" width="236" height="148.8" rx="28" ry="28"
               fill="var(--perimeter-fill)" stroke="var(--accent-orange)" stroke-width="2" stroke-dasharray="6,3" />
       </g>
 
-      <!-- 16-Story Monolithic Building Footprint: 27.9 m x 24.0 m (128.34 x 110.4 px) -->
+      <!-- 16-Story Monolithic Building Footprint: 45.0 m x 23.2 m (180.0 x 92.8 px) -->
       <g id="building-footprint" class="zone-interactive" data-zone="building">
-        <rect x="300.83" y="238.7" width="128.34" height="110.4"
+        <rect x="275" y="235" width="180" height="92.8"
               fill="var(--building-fill)" stroke="var(--building-stroke)" stroke-width="2.2" />
-        <!-- Structural grid hint inside building -->
-        <line x1="343.6" y1="238.7" x2="343.6" y2="349.1" stroke="var(--building-stroke)" stroke-width="0.6" stroke-opacity="0.35" />
-        <line x1="386.4" y1="238.7" x2="386.4" y2="349.1" stroke="var(--building-stroke)" stroke-width="0.6" stroke-opacity="0.35" />
-        <line x1="300.83" y1="275.5" x2="429.17" y2="275.5" stroke="var(--building-stroke)" stroke-width="0.6" stroke-opacity="0.35" />
-        <line x1="300.83" y1="312.3" x2="429.17" y2="312.3" stroke="var(--building-stroke)" stroke-width="0.6" stroke-opacity="0.35" />
+        <!-- Structural zone hints (3 captures, 2 cores) -->
+        <line x1="335" y1="235" x2="335" y2="327.8" stroke="var(--building-stroke)" stroke-width="0.6" stroke-opacity="0.4" />
+        <line x1="395" y1="235" x2="395" y2="327.8" stroke="var(--building-stroke)" stroke-width="0.6" stroke-opacity="0.4" />
+        <line x1="275" y1="281.4" x2="455" y2="281.4" stroke="var(--building-stroke)" stroke-width="0.6" stroke-opacity="0.3" />
         <!-- Building labels -->
-        <text x="365" y="286" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--text-primary)">Секція № 9 (16 пов.)</text>
-        <text x="365" y="302" text-anchor="middle" font-size="10.5" font-weight="500" fill="var(--text-secondary)">27,9 × 24,0 м</text>
-        <text x="365" y="316" text-anchor="middle" font-size="10.5" font-weight="500" fill="var(--text-secondary)">H = 52,20 м</text>
+        <text x="365" y="271" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--text-primary)">16-пов. двоядерний будинок</text>
+        <text x="365" y="287" text-anchor="middle" font-size="10.5" font-weight="500" fill="var(--text-secondary)">45,0 × 23,2 м (1045 м²)</text>
+        <text x="365" y="302" text-anchor="middle" font-size="10.5" font-weight="500" fill="var(--text-secondary)">H = 53,12 м | 67 пілонів | 4 ядра</text>
       </g>
 
       <!-- Civil Protection Sign Indicator (100x60 cm) at site entrance -->
-      <g id="cp-sign" class="zone-interactive" data-zone="sign" transform="translate(451, 326)">
+      <g id="cp-sign" class="zone-interactive" data-zone="sign" transform="translate(253, 198)">
         <rect x="-5" y="-4" width="10" height="7" rx="1" fill="#FCC934" stroke="var(--text-primary)" stroke-width="1" />
         <line x1="-2" y1="-1" x2="2" y2="-1" stroke="#1B1C1D" stroke-width="1" />
         <line x1="-2" y1="1" x2="2" y2="1" stroke="#1B1C1D" stroke-width="1" />
       </g>
 
-      <!-- Tower Crane Liebherr 140 EC-H10: centered at (365, 218), offset 4.5 m from north facade -->
+      <!-- Tower Crane Liebherr 140 EC-H 10: centered at (365, 215), offset 5.0 m (20 px) from north facade -->
       <g id="tower-crane" class="zone-interactive" data-zone="crane">
-        <!-- Anchor tie to building north facade (4.5 m = 20.7 px) -->
-        <line x1="365" y1="224" x2="365" y2="238.7" stroke="var(--text-primary)" stroke-width="2" />
-        <text x="371" y="233" font-size="9" font-weight="600" fill="var(--text-primary)">4,5 м</text>
+        <line x1="365" y1="221" x2="365" y2="235" stroke="var(--text-primary)" stroke-width="2" />
+        <text x="371" y="231" font-size="9" font-weight="600" fill="var(--text-primary)">5,0 м</text>
 
         <!-- Crane Jib -->
-        <line x1="322.1" y1="244.8" x2="489.8" y2="140.0" stroke="var(--text-primary)" stroke-width="2.4" stroke-linecap="round" />
+        <line x1="327.7" y1="238.3" x2="490.5" y2="136.6" stroke="var(--text-primary)" stroke-width="2.4" stroke-linecap="round" />
         <!-- Counterweight block -->
-        <rect x="319" y="239" width="10" height="10" transform="rotate(-32 324 244)" fill="var(--text-secondary)" stroke="var(--text-primary)" stroke-width="1" />
-        <!-- Trolley position at R = 28 m -->
-        <circle cx="474.2" cy="149.7" r="4" fill="var(--accent-blue)" stroke="var(--bg)" stroke-width="1.2" />
+        <rect x="322.7" y="233.3" width="10" height="10" transform="rotate(-32 327.7 238.3)" fill="var(--text-secondary)" stroke="var(--text-primary)" stroke-width="1" />
+        <!-- Trolley position at R = 32 m -->
+        <circle cx="473.6" cy="147.2" r="4" fill="var(--accent-blue)" stroke="var(--bg)" stroke-width="1.2" />
         <!-- Crane mast square -->
-        <rect x="359" y="212" width="12" height="12" fill="var(--badge-bg)" stroke="var(--text-primary)" stroke-width="1.8" />
-        <line x1="359" y1="212" x2="371" y2="224" stroke="var(--text-primary)" stroke-width="1.1" />
-        <line x1="371" y1="212" x2="359" y2="224" stroke="var(--text-primary)" stroke-width="1.1" />
+        <rect x="359" y="209" width="12" height="12" fill="var(--badge-bg)" stroke="var(--text-primary)" stroke-width="1.8" />
+        <line x1="359" y1="209" x2="371" y2="221" stroke="var(--text-primary)" stroke-width="1.1" />
+        <line x1="371" y1="209" x2="359" y2="221" stroke="var(--text-primary)" stroke-width="1.1" />
       </g>
 
       <!-- Clean Margin Callouts & Dimension Leaders -->
       <g id="callouts-right" font-size="11">
-        <!-- R = 45.0 m (rebar) -->
-        <polyline points="528,89 586,44 600,44" fill="none" stroke="var(--accent-red)" stroke-width="1.2" />
-        <circle cx="528" cy="89" r="2.8" fill="var(--accent-red)" />
-        <text x="605" y="42" font-weight="700" fill="var(--accent-red)">R = 45,0 м</text>
-        <text x="605" y="55" font-size="10" fill="var(--text-secondary)">Небезпечна зона</text>
-        <text x="605" y="67" font-size="10" fill="var(--text-secondary)">(арматура 6 м)</text>
+        <!-- R = 50.00 m (rebar) -->
+        <polyline points="522.6,91.9 584,42 598,42" fill="none" stroke="var(--accent-red)" stroke-width="1.2" />
+        <circle cx="522.6" cy="91.9" r="2.8" fill="var(--accent-red)" />
+        <text x="603" y="40" font-weight="700" fill="var(--accent-red)">R = 50,00 м</text>
+        <text x="603" y="53" font-size="10" fill="var(--text-secondary)">Небезпечна зона</text>
+        <text x="603" y="65" font-size="10" fill="var(--text-secondary)">(виліт 37 м, арматура 6 м)</text>
 
-        <!-- R = 43.1 m (bucket) -->
-        <polyline points="541,126 586,102 600,102" fill="none" stroke="var(--accent-cyan)" stroke-width="1.2" />
-        <circle cx="541" cy="126" r="2.8" fill="var(--accent-cyan)" />
-        <text x="605" y="100" font-weight="700" fill="var(--accent-cyan)">R = 43,1 м</text>
-        <text x="605" y="113" font-size="10" fill="var(--text-secondary)">Небезпечна зона</text>
-        <text x="605" y="125" font-size="10" fill="var(--text-secondary)">(баддя БП-1,6)</text>
+        <!-- R = 48.65 m (bucket BP-1.0) -->
+        <polyline points="542.8,135.8 584,102 598,102" fill="none" stroke="var(--accent-cyan)" stroke-width="1.2" />
+        <circle cx="542.8" cy="135.8" r="2.8" fill="var(--accent-cyan)" />
+        <text x="603" y="100" font-weight="700" fill="var(--accent-cyan)">R = 48,65 м</text>
+        <text x="603" y="113" font-size="10" fill="var(--text-secondary)">Небезпечна зона</text>
+        <text x="603" y="125" font-size="10" fill="var(--text-secondary)">(виліт 37 м, БП-1,0)</text>
 
-        <!-- R = 32.0 m (limited reach) -->
-        <polyline points="504,170 586,162 600,162" fill="none" stroke="var(--accent-blue)" stroke-width="1.2" />
-        <circle cx="504" cy="170" r="2.8" fill="var(--accent-blue)" />
-        <text x="605" y="160" font-weight="700" fill="var(--accent-blue)">R = 32,0 м</text>
-        <text x="605" y="173" font-size="10" fill="var(--text-secondary)">Обмежений виліт</text>
-        <text x="605" y="185" font-size="10" fill="var(--text-secondary)">каретки крана</text>
+        <!-- R = 37.0 m (working limited reach) -->
+        <polyline points="510.8,189.3 584,162 598,162" fill="none" stroke="var(--accent-blue)" stroke-width="1.2" />
+        <circle cx="510.8" cy="189.3" r="2.8" fill="var(--accent-blue)" />
+        <text x="603" y="160" font-weight="700" fill="var(--accent-blue)">R = 37,0 м</text>
+        <text x="603" y="173" font-size="10" fill="var(--text-secondary)">Робоче обмеження</text>
+        <text x="603" y="185" font-size="10" fill="var(--text-secondary)">вильоту каретки</text>
 
-        <!-- R = 28.0 m (working reach) -->
-        <polyline points="493,228 586,222 600,222" fill="none" stroke="var(--accent-blue)" stroke-width="1.1" stroke-dasharray="3,2" />
-        <circle cx="493" cy="228" r="2.5" fill="var(--accent-blue)" />
-        <text x="605" y="220" font-weight="600" fill="var(--accent-blue)">R = 28,0 м</text>
-        <text x="605" y="233" font-size="10" fill="var(--text-secondary)">Монтажний виліт</text>
+        <!-- R = 32.0 m (Krylov sector limited reach) -->
+        <polyline points="492.5,226.2 584,222 598,222" fill="none" stroke="var(--accent-blue)" stroke-width="1.1" stroke-dasharray="3,2" />
+        <circle cx="492.5" cy="226.2" r="2.5" fill="var(--accent-blue)" />
+        <text x="603" y="220" font-weight="600" fill="var(--accent-blue)">R = 32,0 м</text>
+        <text x="603" y="233" font-size="10" fill="var(--text-secondary)">Обмеження в бік</text>
+        <text x="603" y="245" font-size="10" fill="var(--text-secondary)">пров. Крилова</text>
 
         <!-- +7.0 m building perimeter danger zone -->
-        <polyline points="461,284 586,284 600,284" fill="none" stroke="var(--accent-orange)" stroke-width="1.2" />
-        <circle cx="461" cy="284" r="2.8" fill="var(--accent-orange)" />
-        <text x="605" y="282" font-weight="700" fill="var(--accent-orange)">+7,0 м від стін</text>
-        <text x="605" y="295" font-size="10" fill="var(--text-secondary)">Зона відльоту</text>
-        <text x="605" y="307" font-size="10" fill="var(--text-secondary)">(Табл. Е.1, H=52,2 м)</text>
+        <polyline points="483,281 584,284 598,284" fill="none" stroke="var(--accent-orange)" stroke-width="1.2" />
+        <circle cx="483" cy="281" r="2.8" fill="var(--accent-orange)" />
+        <text x="603" y="282" font-weight="700" fill="var(--accent-orange)">+7,0 м від стін</text>
+        <text x="603" y="295" font-size="10" fill="var(--text-secondary)">Зона відльоту</text>
+        <text x="603" y="307" font-size="10" fill="var(--text-secondary)">(Табл. Е.1, H=53,12 м)</text>
 
-        <!-- Civil Protection Sign 100x60 cm & Site Boundary -->
-        <polyline points="457,326 586,342 600,342" fill="none" stroke="var(--text-secondary)" stroke-width="1.1" />
-        <text x="605" y="340" font-weight="600" fill="var(--text-primary)">Знак ЦЗ 100×60 см</text>
-        <text x="605" y="353" font-size="10" fill="var(--text-secondary)">Межа ділянки 0,12 га</text>
-        <text x="605" y="365" font-size="10" fill="var(--text-secondary)">(1 200 м²)</text>
+        <!-- Site Boundary 0.24 ha -->
+        <polyline points="477,336 584,344 598,344" fill="none" stroke="var(--text-secondary)" stroke-width="1.1" />
+        <text x="603" y="342" font-weight="600" fill="var(--text-primary)">Ділянка 0,24 га</text>
+        <text x="603" y="355" font-size="10" fill="var(--text-secondary)">(2400 м²) і знак ЦЗ</text>
+        <text x="603" y="367" font-size="10" fill="var(--text-secondary)">100×60 см на в'їзді</text>
       </g>
 
       <!-- Left side callouts: Crane info & Forbidden Slew Zone -->
       <g id="callouts-left">
-        <!-- Top-left crane badge -->
-        <rect x="14" y="14" width="166" height="58" rx="6" fill="var(--badge-bg)" stroke="var(--grid-major)" stroke-width="1" />
-        <text x="24" y="32" font-size="11.5" font-weight="700" fill="var(--text-primary)">Liebherr 140 EC-H10</text>
-        <text x="24" y="47" font-size="10.5" fill="var(--text-secondary)">H під гаком = 68,1 м</text>
-        <text x="24" y="61" font-size="10.5" fill="var(--text-secondary)">Прив'язка до каркасу: 4,5 м</text>
+        <rect x="12" y="14" width="174" height="68" rx="6" fill="var(--badge-bg)" stroke="var(--grid-major)" stroke-width="1" />
+        <text x="22" y="31" font-size="11.2" font-weight="700" fill="var(--text-primary)">Liebherr 140 EC-H 10</text>
+        <text x="22" y="46" font-size="10" fill="var(--text-secondary)">Стріла 50 м | H гака = 68,1 м</text>
+        <text x="22" y="60" font-size="10" fill="var(--text-secondary)">Прив'язка до фасаду: 5,0 м</text>
+        <text x="22" y="74" font-size="10" fill="var(--text-secondary)">Тара: 2 × БП-1,0 (2,90 т)</text>
 
-        <!-- Forbidden slew zone label box on left -->
-        <rect x="14" y="210" width="144" height="72" rx="6" fill="var(--badge-bg)" stroke="var(--accent-red)" stroke-width="1.2" />
-        <text x="23" y="227" font-size="10.5" font-weight="700" fill="var(--accent-red)">Зона заборони повороту</text>
-        <text x="23" y="242" font-size="10" fill="var(--text-secondary)">Пров. Крилова та існуюча</text>
-        <text x="23" y="255" font-size="10" fill="var(--text-secondary)">житлова забудова (2–5 пов.)</text>
-        <text x="23" y="270" font-size="9.5" font-weight="600" fill="var(--accent-red)">→ Електронний обмежувач</text>
-        <line x1="158" y1="246" x2="210" y2="246" stroke="var(--accent-red)" stroke-width="1.3" marker-end="url(#arrow-red)" />
+        <rect x="12" y="212" width="146" height="72" rx="6" fill="var(--badge-bg)" stroke="var(--accent-red)" stroke-width="1.2" />
+        <text x="21" y="229" font-size="10.5" font-weight="700" fill="var(--accent-red)">Зона заборони повороту</text>
+        <text x="21" y="244" font-size="10" fill="var(--text-secondary)">Пров. Крилова та існуюча</text>
+        <text x="21" y="257" font-size="10" fill="var(--text-secondary)">забудова 2КЖ / 5КЖ</text>
+        <text x="21" y="272" font-size="9.5" font-weight="600" fill="var(--accent-red)">→ Координатне блокування</text>
+        <line x1="158" y1="248" x2="210" y2="275" stroke="var(--accent-red)" stroke-width="1.3" marker-end="url(#arrow-red)" />
       </g>
 
       <!-- North Arrow (Bottom-right) -->
-      <g id="north-arrow" transform="translate(722, 412)">
+      <g id="north-arrow" transform="translate(722, 416)">
         <circle cx="0" cy="0" r="18" fill="var(--badge-bg)" stroke="var(--grid-major)" stroke-width="1" />
         <polygon points="0,-13 4.5,3 0,-1 -4.5,3" fill="var(--text-primary)" />
         <text x="0" y="13" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--text-secondary)">Пн</text>
       </g>
 
-      <!-- Metric Scale Bar (0–20 m = 92 px) at Bottom-left -->
+      <!-- Metric Scale Bar (0-20 m = 80 px) at Bottom-left -->
       <g id="scale-bar" transform="translate(18, 434)">
-        <rect x="0" y="0" width="46" height="5" fill="var(--text-primary)" />
-        <rect x="46" y="0" width="46" height="5" fill="var(--badge-bg)" stroke="var(--text-primary)" stroke-width="1" />
+        <rect x="0" y="0" width="40" height="5" fill="var(--text-primary)" />
+        <rect x="40" y="0" width="40" height="5" fill="var(--badge-bg)" stroke="var(--text-primary)" stroke-width="1" />
         <line x1="0" y1="-3" x2="0" y2="6" stroke="var(--text-primary)" stroke-width="1" />
-        <line x1="46" y1="-3" x2="46" y2="6" stroke="var(--text-primary)" stroke-width="1" />
-        <line x1="92" y1="-3" x2="92" y2="6" stroke="var(--text-primary)" stroke-width="1" />
+        <line x1="40" y1="-3" x2="40" y2="6" stroke="var(--text-primary)" stroke-width="1" />
+        <line x1="80" y1="-3" x2="80" y2="6" stroke="var(--text-primary)" stroke-width="1" />
         <text x="0" y="17" font-size="10" fill="var(--text-secondary)">0</text>
-        <text x="46" y="17" text-anchor="middle" font-size="10" fill="var(--text-secondary)">10</text>
-        <text x="92" y="17" text-anchor="middle" font-size="10" fill="var(--text-secondary)">20 м</text>
+        <text x="40" y="17" text-anchor="middle" font-size="10" fill="var(--text-secondary)">10</text>
+        <text x="80" y="17" text-anchor="middle" font-size="10" fill="var(--text-secondary)">20 м</text>
       </g>
     </svg>
   </div>
@@ -807,11 +807,11 @@
 
   <!-- Caption & Sources -->
   <p class="caption">
-    <b>Розрахункова схема небезпечних зон за ДБН А.3.2-2-2009 (Додаток Е, Табл. Е.1)</b> для 16-поверхової секції № 9 (висота 52,20 м) та баштового крана Liebherr 140 EC-H10 (висота під гаком 68,1 м). Верхня панель показує масштабований план зони відльоту предметів від стін (+7,0 м), робочого (28 м) та обмеженого (32 м) вильоту каретки й небезпечних зон крана (43,1 м для бадді БП-1,6 та 45,0 м для арматури 6 м) із виділенням забороненого сектора повороту в бік існуючої житлової забудови по пров. Крилова. Нижня панель розкладає кожен радіус на нормативні складові.
+    <b>Розрахункова схема небезпечних зон за ДБН А.3.2-2-2009 (Додаток Е, Табл. Е.1)</b> для 16-поверхового двоядерного будинку (45,0 × 23,2 м, висота 53,12 м, ділянка 0,24 га) та баштового крана Liebherr 140 EC-H 10 зі стрілою 50 м (висота під гаком 68,1 м). Верхня панель показує масштабований план зони відльоту предметів від стін (+7,0 м), робочого (37,0 м) та секторно обмеженого (32,0 м у бік пров. Крилова) вильоту каретки й небезпечних зон крана (48,65 м для пари змінних бадей БП-1,0 масою 2,90 т та 50,00 м для 6-метрового пакета арматури) із виділенням забороненого сектора повороту в бік забудови 2КЖ/5КЖ. Нижня панель розкладає кожен радіус на нормативні складові.
   </p>
 
   <div class="sources">
-    Джерела даних: <a href="https://dnaop.com/html/33719_24.html" target="_blank" rel="noopener noreferrer">ДБН А.3.2-2-2009 (Додаток Е, Табл. Е.1)</a>; інженерні розрахунки параметрів безпеки праці дипломного проєкту.
+    Джерела даних: <a href="https://dnaop.com/html/33719_24.html" target="_blank" rel="noopener noreferrer">ДБН А.3.2-2-2009 (Додаток Е, Табл. Е.1)</a>; інженерні розрахунки розділів ТОБВ та охорони праці дипломного проєкту.
   </div>
 </div>
 
@@ -830,108 +830,126 @@
     {
       id: 'perimeter',
       scenario: 'Периметр будівлі',
-      sublabel: 'H = 52,20 м (від зовнішніх стін)',
+      sublabel: 'H = 53,12 м (від зовнішніх стін)',
       reach: 0,
       halfLoad: 0,
       scatter: 7.0,
       total: 7.0,
       scatterType: 'bldg',
-      interpText: 'Інтерполяція: 6,29 м → прийнято консервативно 7,0 м (інтервал «до 70 м»).',
-      restriction: 'Обов’язкове захисне огородження по периметру та захисні козирки над входами.'
+      interpText: 'Інтерполяція: 6,32 м → прийнято консервативно 7,0 м (інтервал «до 70 м»).',
+      restriction: 'Обов’язкове захисне огородження по периметру, фасадні уловлювальні сітки та козирки над тротуарами.'
     },
     {
-      id: 'work',
-      scenario: 'Кран: монтажний виліт + арматура 6 м',
-      sublabel: 'Rкр = 28,0 м; lвант = 6,0 м',
-      reach: 28.0,
-      halfLoad: 3.0,
-      scatter: 10.0,
-      total: 41.0,
-      scatterType: 'crane',
-      interpText: 'Sкр (інтерп. для H = 68,1 м): 9,89 м → прийнято 10,0 м за Табл. Е.1.',
-      restriction: 'Контроль стропування довгомірних пакетів арматури; робота лише за командами стропальника.'
-    },
-    {
-      id: 'bucket',
-      scenario: 'Кран: обмежений виліт + баддя БП-1,6',
-      sublabel: 'Rкр = 32,0 м; lвант = 2,2 м',
+      id: 'limit-bucket',
+      scenario: 'Обмежений сектор (32,0 м) + БП-1,0',
+      sublabel: 'Rкр = 32,0 м (пров. Крилова); lвант = 3,3 м',
       reach: 32.0,
-      halfLoad: 1.1,
+      halfLoad: 1.65,
       scatter: 10.0,
-      total: 43.1,
+      total: 43.65,
       scatterType: 'crane',
       interpText: 'Sкр (інтерп. для H = 68,1 м): 9,89 м → прийнято 10,0 м за Табл. Е.1.',
-      restriction: 'Обмеження вильоту каретки на 32,0 м; заборона пронесення бадді над пров. Крилова.'
+      restriction: 'Координатне блокування вильоту до 32,0 м і заборона пронесення вантажів над пров. Крилова.'
     },
     {
-      id: 'rebar',
-      scenario: 'Кран: обмежений виліт + арматура 6 м',
-      sublabel: 'Rкр = 32,0 м; lвант = 6,0 м',
+      id: 'limit-rebar',
+      scenario: 'Обмежений сектор (32,0 м) + арматура 6 м',
+      sublabel: 'Rкр = 32,0 м (пров. Крилова); lвант = 6,0 м',
       reach: 32.0,
       halfLoad: 3.0,
       scatter: 10.0,
       total: 45.0,
       scatterType: 'crane',
+      interpText: 'Sкр (інтерп. для H = 68,1 м): 9,89 м → прийнято 10,0 м за Табл. Е.1.',
+      restriction: 'Секторне блокування повороту стріли над пров. Крилова та існуючою забудовою 2КЖ/5КЖ.'
+    },
+    {
+      id: 'bucket',
+      scenario: 'Робочий виліт (37,0 м) + баддя БП-1,0',
+      sublabel: 'Rкр = 37,0 м; lвант = 3,3 м (маса 2,90 т)',
+      reach: 37.0,
+      halfLoad: 1.65,
+      scatter: 10.0,
+      total: 48.65,
+      scatterType: 'crane',
+      interpText: 'Sкр (інтерп. для H = 68,1 м): 9,89 м → прийнято 10,0 м за Табл. Е.1.',
+      restriction: 'Подавання парою змінних бадей БП-1,0 (2,90 т < 3,48 т на кутовому вильоті 36,08 м).'
+    },
+    {
+      id: 'rebar',
+      scenario: 'Робочий виліт (37,0 м) + арматура 6 м',
+      sublabel: 'Rкр = 37,0 м; lвант = 6,0 м',
+      reach: 37.0,
+      halfLoad: 3.0,
+      scatter: 10.0,
+      total: 50.0,
+      scatterType: 'crane',
       interpText: 'Максимальна розрахункова небезпечна зона (Sкр = 10,0 м за Табл. Е.1).',
-      restriction: 'Виходить за межі ділянки 0,12 га — обов’язковий електронний обмежувач повороту стріли.'
+      restriction: 'Виходить за межі ділянки 0,24 га – обов’язковий електронний координатний захист крана.'
     }
   ];
 
   const zoneTooltips = {
     rebar: {
-      title: 'Небезпечна зона крана: арматура / опалубка 6 м — 45,0 м',
-      meta: 'Формула: 32,0 м (виліт) + 3,0 м (0,5·l) + 10,0 м (Sкр за Табл. Е.1). Інтерп. Sкр = 9,89 м.',
-      rule: 'Перекриває пров. Крилова та сусідні будинки — обов’язкове блокування повороту стріли.'
+      title: 'Небезпечна зона крана: арматура / опалубка 6 м – 50,00 м',
+      meta: 'Формула: 37,0 м (робочий виліт) + 3,0 м (0,5·6,0 м) + 10,0 м (Sкр за Табл. Е.1). Інтерп. Sкр = 9,89 м.',
+      rule: 'Перевищує межі ділянки 0,24 га – обов’язкове координатне блокування повороту стріли.'
     },
     bucket: {
-      title: 'Небезпечна зона крана: бетонна баддя БП-1,6 — 43,1 м',
-      meta: 'Формула: 32,0 м (виліт) + 1,1 м (0,5·2,2 м) + 10,0 м (Sкр за Табл. Е.1). Інтерп. Sкр = 9,89 м.',
-      rule: 'Потребує електронного обмеження вильоту каретки (32 м) і сектора повороту.'
+      title: 'Небезпечна зона крана: бетонна баддя БП-1,0 – 48,65 м',
+      meta: 'Формула: 37,0 м (виліт) + 1,65 м (0,5·3,3 м) + 10,0 м (Sкр за Табл. Е.1). Маса бадді з бетоном – 2,90 т.',
+      rule: 'Потребує електронного обмеження вильоту каретки 37,0 м (32,0 м у бік пров. Крилова).'
     },
     limit: {
-      title: 'Обмежений виліт каретки крана — R = 32,0 м',
-      meta: 'Максимальний паспортний виліт Liebherr 140 EC-H10 становить 45,0 м; у проєкті обмежено до 32,0 м.',
-      rule: 'Покриває весь контур секції № 9 (макс. відстань до далекого кута ≈ 31,7 м).'
+      title: 'Робоче обмеження вильоту каретки – R = 37,0 м',
+      meta: 'Паспортна довжина стріли Liebherr 140 EC-H 10 становить 50 м; робочий виліт обмежено до 37,0 м.',
+      rule: 'Перекриває кутову точку блоку 45,0 × 23,2 м (Rпотр = 36,08 м, вантажопідйомність 3,48 т > 2,90 т).'
     },
     work: {
-      title: 'Розрахунковий монтажний виліт — R = 28,0 м',
-      meta: 'Робочий виліт для основної зони бетонування та армування перекриттів (Rнеб з арматурою = 41,0 м).',
-      rule: 'Дозволяє оптимізувати вантажопідйомність і зменшити небезпечну зону на 4,0 м.'
+      title: 'Секторне обмеження вильоту в бік пров. Крилова – R = 32,0 м',
+      meta: 'Зменшує небезпечну зону у південному секторі до 43,65 м (БП-1,0) та 45,00 м (арматура 6 м).',
+      rule: 'Працює спільно з електронним обмежувачем повороту над пров. Крилова й будинками 2КЖ/5КЖ.'
     },
     perimeter: {
-      title: 'Небезпечна зона по периметру будівлі — +7,0 м',
-      meta: 'Hбуд = 52,20 м. Інтерполяція за Табл. Е.1: 6,29 м → прийнято консервативно 7,0 м (до 70 м).',
-      rule: 'Прохід людей заборонено; над входами влаштовуються захисні козирки.'
+      title: 'Небезпечна зона по периметру будівлі – +7,0 м',
+      meta: 'Hбуд = 53,12 м (від -0,200 до +52,920). Інтерполяція: 6,32 м → прийнято консервативно 7,0 м.',
+      rule: 'По периметру монтуються фасадні уловлювальні сітки та захисні козирки над тротуарами.'
     },
     forbidden: {
       title: 'Заборонений сектор повороту стріли',
-      meta: 'Південний / південно-західний напрямок: пров. Крилова та житлова забудова (2–5 пов.).',
-      rule: 'Встановлюється електронний обмежувач повороту (slew-limiter) баштового крана.'
+      meta: 'Південний / південно-західний напрямок: пров. Крилова та існуюча цегляна забудова 2КЖ і 5КЖ.',
+      rule: 'Блокується електронним координатним захистом крана (slew-limiter).'
     },
     building: {
-      title: '16-поверхова монолітна секція № 9',
-      meta: 'Габарити в плані: 27,9 × 24,0 м; загальна висота: 52,20 м (м. Житомир).',
-      rule: 'Зона монолітних робіт обладнується інвентарним огородженням та уловлювальними сітками.'
+      title: '16-поверховий двоядерний монолітний будинок',
+      meta: 'Габарити в плані: 45,0 × 23,2 м (1045 м²); повна висота 53,12 м; 67 пілонів, 4 ядра, без підвалу.',
+      rule: 'Монтажні горизонти обладнуються огорожами 1,1 м із бортом 0,15 м та уловлювальними сітками.'
     },
     crane: {
-      title: 'Баштовий кран Liebherr 140 EC-H10',
-      meta: 'Висота під гаком: 68,1 м; відстань від осі башти до фасаду: 4,5 м (з прив’язкою до каркасу).',
-      rule: 'Обов’язкове захисне заземлення (R ≤ 4 Ом) та обмежувачі робочих рухів.'
+      title: 'Баштовий кран Liebherr 140 EC-H 10 (стріла 50 м)',
+      meta: 'Висота під гаком: 68,1 м; відступ осі башти від північного фасаду: 5,0 м (кріплення тяжами до каркаса).',
+      rule: 'Обов’язкове захисне заземлення (контур n=8, R = 3,13 Ом ≤ 4,0 Ом) і координатні обмежувачі.'
     },
     site: {
-      title: 'Межа будівельного майданчика — 0,12 га (1 200 м²)',
-      meta: 'Стиснені умови міської забудови в м. Житомирі.',
-      rule: 'Периметр огороджується суцільним парканом; виїзд обладнується мийкою коліс.'
+      title: 'Межа будівельного майданчика – 0,24 га (2400 м²)',
+      meta: 'Стиснені міські умови Корольовського району м. Житомира (майдан Мистецькі Ворота, 9).',
+      rule: 'Суцільна огорожа висотою ≥ 2,0 м, П-подібний проїзд 4,5-6,0 м, мийка коліс на в’їзді.'
+    },
+    amenities: {
+      title: 'Двоярусне побутове містечко (пляма 55 м² / 100 м² площ)',
+      meta: 'Північно-східний кут майданчика: гардеробна, сушильня, обігрів, їдальня (60 м²), санмодуль, виконробська.',
+      rule: 'Розміщено в секторі, заблокованому координатним обмежувачем повороту стріли крана.'
     },
     sign: {
-      title: 'Знак цивільного захисту 100×60 см',
-      meta: 'Інформаційно-попереджувальний знак на межі будівельного майданчика.',
-      rule: 'Інформує про межі небезпечних зон, відповідальних осіб та порядок дій під час тривоги.'
+      title: 'Інформаційна табличка ЦЗ 100×60 см',
+      meta: 'Розміщується на в’їзді й огорожі майданчика відповідно до Постанов КМУ № 1092 і № 1128.',
+      rule: 'Інформує про забезпечення укриттям та порядок дій за Жовтого і Червоного рівнів тривоги.'
     }
   };
 
   function fmtUk(num) {
-    return num.toFixed(1).replace('.', ',');
+    const s = (Math.round(num * 100) % 10 === 0) ? num.toFixed(1) : num.toFixed(2);
+    return s.replace('.', ',');
   }
 
   const barsContainer = document.getElementById('bars-container');
@@ -968,7 +986,7 @@
       segReach.style.width = (item.reach / MAX_VAL * 100) + '%';
       segReach.textContent = fmtUk(item.reach);
       attachTooltip(segReach, {
-        title: item.scenario + ' — Виліт стріли',
+        title: item.scenario + ' – Виліт стріли',
         meta: 'Складова Rкр = ' + fmtUk(item.reach) + ' м (із загального радіуса ' + fmtUk(item.total) + ' м).',
         rule: item.restriction
       });
@@ -988,7 +1006,7 @@
         segHalf.appendChild(tiny);
       }
       attachTooltip(segHalf, {
-        title: item.scenario + ' — 0,5 габариту вантажу',
+        title: item.scenario + ' – 0,5 габариту вантажу',
         meta: 'Складова 0,5·lвант = ' + fmtUk(item.halfLoad) + ' м (повний габарит ' + fmtUk(item.halfLoad * 2) + ' м).',
         rule: item.restriction
       });
@@ -1001,7 +1019,7 @@
       segScatter.style.width = (item.scatter / MAX_VAL * 100) + '%';
       segScatter.textContent = fmtUk(item.scatter);
       attachTooltip(segScatter, {
-        title: item.scenario + ' — Відліт за Табл. Е.1',
+        title: item.scenario + ' – Відліт за Табл. Е.1',
         meta: 'Нормативний відліт = ' + fmtUk(item.scatter) + ' м. ' + item.interpText,
         rule: item.restriction
       });
@@ -1012,7 +1030,7 @@
 
     const totalDiv = document.createElement('div');
     totalDiv.className = 'bar-total';
-    totalDiv.textContent = fmtUk(item.total) + ' м';
+    totalDiv.textContent = item.total.toFixed(2).replace('.', ',') + ' м';
 
     row.appendChild(labelDiv);
     row.appendChild(track);
@@ -1086,15 +1104,15 @@
       ringBucket.classList.add('highlighted-stroke');
       ringRebar.classList.add('dimmed');
       rows.forEach(function (r) {
-        if (r.dataset.id === 'bucket') r.classList.add('active-row');
-        else if (r.dataset.id === 'rebar') r.classList.add('dimmed-row');
+        if (r.dataset.id === 'bucket' || r.dataset.id === 'limit-bucket') r.classList.add('active-row');
+        else if (r.dataset.id === 'rebar' || r.dataset.id === 'limit-rebar') r.classList.add('dimmed-row');
       });
     } else if (mode === 'rebar') {
       ringRebar.classList.add('highlighted-stroke');
       ringBucket.classList.add('dimmed');
       rows.forEach(function (r) {
-        if (r.dataset.id === 'rebar') r.classList.add('active-row');
-        else if (r.dataset.id === 'bucket') r.classList.add('dimmed-row');
+        if (r.dataset.id === 'rebar' || r.dataset.id === 'limit-rebar') r.classList.add('active-row');
+        else if (r.dataset.id === 'bucket' || r.dataset.id === 'limit-bucket') r.classList.add('dimmed-row');
       });
     }
   }
